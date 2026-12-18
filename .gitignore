@@ -1,0 +1,21 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse temporary files
+~$*.docx
+.tmp_junit/
+
+# Python cache
+__pycache__/
+
+# IDE files
+*.launch
+*.pydevproject
+
+# OS files
+Thumbs.db
+.DS_Store
+*.docx
+*.zip
+create_report.py
